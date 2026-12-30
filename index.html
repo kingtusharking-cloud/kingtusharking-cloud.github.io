@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tushar Singh | MBA candidate and analytics graduate</title>
+  <meta name="description" content="Portfolio of Tushar Singh, MBA candidate at Christ University and B.Com Analytics graduate with internship experience in financial analysis.">
+  <meta name="theme-color" content="#050505">
+  <meta property="og:title" content="Tushar Singh | Portfolio">
+  <meta property="og:description" content="MBA candidate at Christ University, B.Com Analytics graduate and competitive chess player.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23050505'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='32' text-anchor='middle' fill='%23d4ae55'%3ETS%3C/text%3E%3C/svg%3E">
+
+  <!-- Google Fonts is free. If it cannot load, the fallback fonts in style.css are used. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Tushar Singh</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteNav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="sr-only">Menu</span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Tushar<br>Singh</h1>
+          <p class="hero-lead">MBA candidate at Christ University and B.Com Analytics graduate, building a career in operations and financial analysis.</p>
+          <div class="actions">
+            <a class="btn btn-gold" href="#contact">Get in touch</a>
+            <a class="btn btn-line" href="#experience">View experience</a>
+          </div>
+        </div>
+
+        <div class="chess">
+          <div class="board-frame">
+            <div class="board-area">
+              <div class="board" id="board" role="group" aria-label="Chessboard. Move the knight to a highlighted square."></div>
+              <svg class="trail" viewBox="0 0 8 8" aria-hidden="true">
+                <polyline id="trail" points=""></polyline>
+              </svg>
+              <span class="knight" id="knight" aria-hidden="true">&#9822;&#xFE0E;</span>
+            </div>
+          </div>
+          <p class="chess-caption">I play competitive chess. Move the knight, or watch it visit all 64 squares.</p>
+          <div class="chess-controls">
+            <button class="btn btn-line btn-small" id="tourButton" type="button">Play the knight's tour</button>
+            <button class="btn btn-text btn-small" id="resetButton" type="button">Reset board</button>
+            <p class="chess-status" id="chessStatus" role="status"></p>
+          </div>
+          <noscript><p class="chess-caption">Turn on JavaScript to play with the board.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="wrap split">
+        <h2>About</h2>
+        <div class="about-copy reveal">
+          <p class="about-lead">I am an analytically driven B.Com (Analytics) graduate, now studying for an MBA at Christ University.</p>
+          <p>I want to apply my foundation in financial accounting, quantitative analysis and process modeling to trade processing, reconciliation and risk-control work, and to contribute to the accuracy, efficiency and integrity of day-to-day operations.</p>
+          <p>Away from work and study, I play competitive chess, invest in stocks and explore AI as a generalist.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="wrap split">
+        <h2>Internship experience</h2>
+        <ol class="timeline" id="timeline">
+          <li class="role reveal">
+            <p class="when"><time datetime="2026-04">April 2026</time> (1 month)</p>
+            <h3>MBA Summer Intern</h3>
+            <p class="where">Tata Coffee Limited, Kodagu</p>
+            <p>Undertook an observation of the overall organizational study, gaining exposure to cross-functional operations and business processes.</p>
+          </li>
+          <li class="role reveal">
+            <p class="when"><time datetime="2024-10">October 2024</time> to <time datetime="2024-11">November 2024</time></p>
+            <h3>Financial Analysis Intern</h3>
+            <p class="where">Tata Coffee Ltd, Kodagu</p>
+            <p>Assisted in the financial analysis, accounting and evaluation of the company's performance. The work also included data collection and corporate research.</p>
+          </li>
+          <li class="role reveal">
+            <p class="when"><time datetime="2024-04">April 2024</time> to <time datetime="2024-05">May 2024</time></p>
+            <h3>Social Intern</h3>
+            <p class="where">Cheshire Homes India Coorg, Kodagu</p>
+            <p>Had the privilege of working directly with people with disabilities, supporting their daily activities and assisting with administrative duties.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="wrap split">
+        <h2>Education</h2>
+        <div class="ledger">
+          <article class="entry reveal">
+            <div>
+              <h3>Christ University</h3>
+              <p>MBA</p>
+              <p class="when">May 2026 to present</p>
+            </div>
+            <p class="score score-word">In progress</p>
+          </article>
+          <article class="entry reveal">
+            <div>
+              <h3>St. Joseph's College of Commerce</h3>
+              <p>B.Com Analytics</p>
+              <p class="when">2023 to 2026</p>
+            </div>
+            <p class="score"><span data-count="7.94" data-decimals="2">7.94</span><small>CGPA out of 10</small></p>
+          </article>
+          <article class="entry reveal">
+            <div>
+              <h3>Coorg Pre-University College</h3>
+              <p>Commerce</p>
+              <p class="when">2021 to 2023</p>
+            </div>
+            <p class="score"><span data-count="87.5" data-decimals="1" data-suffix="%">87.5%</span><small>Marks</small></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="wrap split">
+        <h2>Skills and training</h2>
+        <div class="skills">
+          <div class="reveal">
+            <h3>Certifications and courses</h3>
+            <ul class="rows">
+              <li>IBM Data Analytics with Excel and R</li>
+              <li>IBM AI Developer Professional</li>
+              <li>Creative Thinking Tools for Success and Leadership</li>
+              <li>Advanced Digital Transformation by IIMA</li>
+            </ul>
+          </div>
+          <div class="skill-pair">
+            <div class="reveal">
+              <h3>Workshops attended</h3>
+              <ul class="chips">
+                <li>Excel</li>
+                <li>Artificial Intelligence</li>
+                <li>Tableau and Power BI</li>
+              </ul>
+            </div>
+            <div class="reveal">
+              <h3>Soft skills</h3>
+              <ul class="chips">
+                <li>Analytical thinking</li>
+                <li>Team player</li>
+                <li>Productivity</li>
+                <li>Learning agility</li>
+                <li>Time management</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" id="achievements">
+      <div class="wrap split">
+        <h2>Achievements and activities</h2>
+        <div>
+          <ul class="awards">
+            <li class="reveal">
+              <span class="piece" aria-hidden="true">&#9819;&#xFE0E;</span>
+              <h3>1st place rank holder in chess</h3>
+              <p>Christ University</p>
+            </li>
+            <li class="reveal">
+              <span class="piece" aria-hidden="true">&#9822;&#xFE0E;</span>
+              <h3>State chess player</h3>
+              <p>Under 21 category</p>
+            </li>
+            <li class="reveal">
+              <span class="piece" aria-hidden="true">&#9820;&#xFE0E;</span>
+              <h3>Hackathon winner</h3>
+              <p>Business Expansion Strategy</p>
+            </li>
+            <li class="reveal">
+              <span class="piece" aria-hidden="true">&#9821;&#xFE0E;</span>
+              <h3>Best Outgoing Student</h3>
+              <p>2020 to 2021</p>
+            </li>
+          </ul>
+
+          <div class="skill-pair">
+            <div class="reveal">
+              <h3>Extracurricular activities</h3>
+              <ul class="rows">
+                <li>POC of Connaissance Club</li>
+                <li>Chess Team Captain</li>
+              </ul>
+            </div>
+            <div class="reveal">
+              <h3>Hobbies</h3>
+              <ul class="rows">
+                <li>Competitive chess</li>
+                <li>AI generalist</li>
+                <li>Stock investor</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="wrap">
+        <h2>Let's talk</h2>
+        <p>I am open to internship and analyst opportunities. LinkedIn is the best place to connect.</p>
+        <div class="actions">
+          <a class="btn btn-gold" href="https://www.linkedin.com/in/tushar-singh-0a125a284" target="_blank" rel="noopener noreferrer">Open LinkedIn profile</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year">2026</span> Tushar Singh</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
